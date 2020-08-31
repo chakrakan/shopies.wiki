@@ -16,3 +16,4 @@ Welcome to the shopies wiki!
 
 - https://github.com/Shopify/polaris-react/issues/83
 - literally learning TypeScript & React as I go 😑
+- learning GraphQL as I go
