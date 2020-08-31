@@ -8,3 +8,9 @@ Welcome to the shopies wiki!
 
 - https://github.com/RasCarlito/axios-cache-adapter
 - https://www.apollographql.com/docs/react/caching/cache-configuration/
+
+
+### Issues Ran into
+
+- https://github.com/Shopify/polaris-react/issues/83
+- literally learning TypeScript & React as I go 😑
