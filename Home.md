@@ -8,6 +8,7 @@ Welcome to the shopies wiki!
 
 - https://github.com/RasCarlito/axios-cache-adapter
 - https://www.apollographql.com/docs/react/caching/cache-configuration/
+- https://medium.com/@timothyde/setting-up-autocomplete-with-react-apollo-graphql-and-ant-design-5ce650623bb7
 
 
 ### Issues Ran into
