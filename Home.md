@@ -1,5 +1,9 @@
 Welcome to the shopies wiki!
 
+Web Development
+
+We’re looking for Web Developers who will work closely with the software engineering team, designers and product managers to not only make incredible merchant-facing products, but also developer-facing tools. Our Web Developers use modern technologies and frameworks like **Typescript, React, GraphQL and Apollo** to develop large front-end web applications that scale and perform well on all devices. Ruby on Rails is used to add and modify controllers, models, views, and integrating front-end code into a Rails application.
+
 ### Resources to refer to
 
 - https://polaris.shopify.com/components/
