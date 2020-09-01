@@ -31,6 +31,7 @@ We’re looking for Web Developers who will work closely with the software engin
 ### Issues Ran into
 
 - https://github.com/Shopify/polaris-react/issues/83
+- https://github.com/apollographql/react-apollo/issues/3830
 - literally learning TypeScript & React as I go 😑
 - learning GraphQL as I go
 - [#11](https://github.com/chakrakan/shopies/issues/11)
