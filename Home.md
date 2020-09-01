@@ -21,6 +21,10 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://www.apollographql.com/docs/react/data/queries/#executing-queries-manually
 - https://www.apollographql.com/docs/tutorial/queries/#the-usequery-hook
 - https://stackoverflow.com/questions/48046061/using-lodash-debounce-in-react-to-prevent-requesting-data-as-long-as-the-user-is
+- https://reactjs.org/docs/hooks-reference.html#useeffect
+- https://lodash.com/docs/#debounce
+- https://stackoverflow.com/questions/52504748/debouncing-search-input-onchangetext
+- https://usehooks.com/useDebounce/
 
 
 
