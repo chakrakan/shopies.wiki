@@ -19,6 +19,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://www.apollographql.com/docs/react/development-testing/static-typing/
 - https://www.apollographql.com/blog/reducing-our-redux-code-with-react-apollo-5091b9de9c2a/
 - https://graphql.org/learn/schema/
+- https://www.apollographql.com/docs/react/data/queries/#executing-queries-manually
 
 
 
