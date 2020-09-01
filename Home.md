@@ -35,3 +35,4 @@ We’re looking for Web Developers who will work closely with the software engin
 - literally learning TypeScript & React as I go 😑
 - learning GraphQL as I go
 - [#11](https://github.com/chakrakan/shopies/issues/11)
+- https://github.com/Shopify/polaris-react/issues/2396
