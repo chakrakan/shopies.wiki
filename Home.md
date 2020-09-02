@@ -26,6 +26,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://stackoverflow.com/questions/52504748/debouncing-search-input-onchangetext
 - https://usehooks.com/useDebounce/
 - https://www.pluralsight.com/guides/how-to-statically-type-react-components-with-typescript
+- https://www.robinwieruch.de/local-storage-react
 
 
 
