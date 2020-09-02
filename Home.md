@@ -27,6 +27,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://usehooks.com/useDebounce/
 - https://www.pluralsight.com/guides/how-to-statically-type-react-components-with-typescript
 - https://www.robinwieruch.de/local-storage-react
+- https://github.com/typescript-cheatsheets/react
 
 
 
