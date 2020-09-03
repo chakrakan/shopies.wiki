@@ -29,6 +29,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://www.robinwieruch.de/local-storage-react
 - https://github.com/typescript-cheatsheets/react
 - https://reacttraining.com/blog/useEffect-is-not-the-new-componentDidMount/
+- https://stackoverflow.com/questions/477816/what-is-the-correct-json-content-type
 
 
 
