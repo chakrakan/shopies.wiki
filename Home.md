@@ -34,11 +34,12 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://mherman.org/blog/dockerizing-a-react-app/
 - https://svg2jsx.com/
 
-### Values/Principles guidelines
+### Design Values/Principles guidelines
 
+- https://svg2jsx.com/
 - https://principles.design/examples/shopify-principles
 - https://polaris.shopify.com/foundations/experience-values
-
+- https://www.react-spring.io/docs/hooks/api
 
 
 ### Issues Ran into
