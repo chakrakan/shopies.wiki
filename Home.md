@@ -32,6 +32,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://stackoverflow.com/questions/52895277/async-api-call-inside-foreach-loop
 - https://www.livechat.com/typing-speed-test/#/
 - https://mherman.org/blog/dockerizing-a-react-app/
+- https://svg2jsx.com/
 
 ### Values/Principles guidelines
 
