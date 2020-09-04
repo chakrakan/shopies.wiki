@@ -31,6 +31,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://reacttraining.com/blog/useEffect-is-not-the-new-componentDidMount/
 - https://stackoverflow.com/questions/477816/what-is-the-correct-json-content-type
 - https://stackoverflow.com/questions/52895277/async-api-call-inside-foreach-loop
+- https://www.livechat.com/typing-speed-test/#/
 
 
 
