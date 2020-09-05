@@ -33,6 +33,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://www.livechat.com/typing-speed-test/#/
 - https://mherman.org/blog/dockerizing-a-react-app/
 - https://svg2jsx.com/
+- https://medium.com/trabe/react-useref-hook-b6c9d39e2022
 
 ### Design Values/Principles guidelines
 
