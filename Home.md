@@ -41,6 +41,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - https://principles.design/examples/shopify-principles
 - https://polaris.shopify.com/foundations/experience-values
 - https://www.react-spring.io/docs/hooks/api
+- https://polaris.shopify.com/design/colors
 
 
 ### Issues Ran into
