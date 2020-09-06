@@ -52,3 +52,18 @@ We’re looking for Web Developers who will work closely with the software engin
 - learning GraphQL as I go
 - [#11](https://github.com/chakrakan/shopies/issues/11)
 - https://github.com/Shopify/polaris-react/issues/2396
+
+### Commands
+
+Docker run development server
+
+```
+docker run \
+    -it \
+    --rm \
+    -v ${PWD}:/app \
+    -v /app/node_modules \
+    -p 3001:3000 \
+    -e CHOKIDAR_USEPOLLING=true \
+    shopies:dev
+```
