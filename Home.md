@@ -57,7 +57,7 @@ We’re looking for Web Developers who will work closely with the software engin
 
 ### Commands
 
-Docker run development server
+Docker run development server with polling for development within container
 
 ```
 docker run \
@@ -70,10 +70,10 @@ docker run \
     shopies:dev
 ```
 
-Run the application 
+Run the application standalone
 
 `docker-compose -f docker-compose.prod.yml up -d --build`
 
-Or pull the image from Docker Hub and run the img
+Or pull the production build image from Docker Hub and run it
 
 `docker pull chakrakan/shopies:prod` && `docker run -p 1337:80 -d chakrakan/shopies:prod`
