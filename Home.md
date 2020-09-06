@@ -69,3 +69,11 @@ docker run \
     -e CHOKIDAR_USEPOLLING=true \
     shopies:dev
 ```
+
+Run the application 
+
+`docker-compose -f docker-compose.prod.yml up -d --build`
+
+Or pull the image from Docker Hub and run the img
+
+`docker pull chakrakan/shopies:prod` && `docker run -p 1337:80 -d chakrakan/shopies:prod`
