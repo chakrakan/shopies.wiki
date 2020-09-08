@@ -49,7 +49,6 @@ We’re looking for Web Developers who will work closely with the software engin
 ### Issues Ran into
 
 - keeping track of ALL the states + rules in place. [xd](https://imgur.com/lfzKzUU)
-
 - https://github.com/Shopify/polaris-react/issues/83
 - https://github.com/apollographql/react-apollo/issues/3830
 - literally learning TypeScript & React as I go 😑
