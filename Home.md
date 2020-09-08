@@ -81,7 +81,7 @@ And why not save stuff upon closing tab or quitting browser?
 
 So what's up with URL stuff?
 - it's a hacky approach but it works ✨
-- I didn't think for the scope of this project, I would need a dedicated back-end express/next server and didn't want to meddle with storing all that stuff. I wanted to spend more time learning client side stuff since I can usually spin up backends and APIs just fine but always had barebones front-end to go with it 😅
+- I didn't think for the scope of this project, I would need to spin up a dedicated back-end express/next server w/ a db like postgres and didn't want to meddle with storing all that stuff. I wanted to spend more time learning client side stuff since I can usually spin up backends and APIs just fine but always had barebones front-end to go with it 😅
 - plus shopify does have a split for a separate back-end challenge... if they wanted backend here i feel they wouldn't have done it but i may be wrong 🤔
 
 ### Commands
