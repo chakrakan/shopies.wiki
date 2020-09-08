@@ -78,7 +78,7 @@ And why not save stuff upon closing tab or quitting browser?
 
 - use case wise -> it's only 5 nominations. 
 - If you were to lose it, you can come back and renominate from memory (unless you're the star to the remake of Christopher Nolan's Memento).   
-- Were this 100 nominations+ makes sense to do that but otherwise, don't want to constantly write to localStorage like its a CRUD db unless the user needs it.
+- Were this 100 nominations+ makes sense to do that but otherwise, don't want to constantly write/remove to/from localStorage upon every nomination like its a CRUD db unless the user needs it - plus following principles and guidelines in docs
 
 So what's up with URL stuff?
 - it's a hacky approach but it works ✨
