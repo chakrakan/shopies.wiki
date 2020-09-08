@@ -72,7 +72,7 @@ We’re looking for Web Developers who will work closely with the software engin
 
 Ok so why localStorage instead of other stuff???  
  
-- Because demonstrating I can work with it
+- Because demonstrating I can work with it also it's super easy to use and gets the job done
  
 And why not save stuff upon closing tab or quitting browser?
 
