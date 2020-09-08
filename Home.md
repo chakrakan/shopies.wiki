@@ -54,6 +54,25 @@ We’re looking for Web Developers who will work closely with the software engin
 - learning GraphQL as I go
 - [#11](https://github.com/chakrakan/shopies/issues/11)
 - https://github.com/Shopify/polaris-react/issues/2396
+- save default list/or any list -> info doesn't appear because url is getting checked (fixed)
+
+### Considerations & Tests Performed
+
+- Avg typing speed of a user is 40 words per minute - keeping debounce rate at 800ms for typing search results
+- Adding users
+- Removing a nomination or two -> adding user after
+- Url check when > 5 nominations are manually passed in 👀
+- Url check when adding multiple space/weird characters for names (like query stuff `?``=` `,` etc)
+- Test for text guide disappearing on 5 nominations
+- Test for blank state for listname & user name
+- toast sets stuff twice (fixed - don't put stuff in toast callback duh)
+- check blank assignment for localstorage
+- test repeated pinning, sharing (spam dat)
+
+Ok so why localStorage instead of other stuff??? 
+Because a) demonstrating I can work with it 
+And why not save stuff upon closing tab or quitting browser?
+b) use case wise -> it's only 5 nominations. If you were to lose it, you can come back and renominate from memory (unless you're the star to the remake of Christopher Nolan's Memento). Were this 100 nominations+ makes sense to do that but otherwise, don't want to constantly write to localStorage like its a CRUD db unless the user needs it.
 
 ### Commands
 
