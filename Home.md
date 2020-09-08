@@ -79,6 +79,11 @@ And why not save stuff upon closing tab or quitting browser?
 - If you were to lose it, you can come back and renominate from memory (unless you're the star to the remake of Christopher Nolan's Memento).   
 - Were this 100 nominations+ makes sense to do that but otherwise, don't want to constantly write to localStorage like its a CRUD db unless the user needs it.
 
+So what's up with URL stuff?
+- it's a hacky approach but it works ✨
+- I didn't think for the scope of this project, I would need a dedicated back-end express/next server and didn't want to meddle with storing all that stuff. I wanted to spend more time learning client side stuff since I can usually spin up backends and APIs just fine but always had barebones front-end to go with it 😅
+- plus shopify does have a split for a separate back-end challenge... if they wanted backend here i feel they wouldn't have done it but i may be wrong 🤔
+
 ### Commands
 
 Docker run development server with polling for development within container
