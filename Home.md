@@ -62,7 +62,7 @@ We’re looking for Web Developers who will work closely with the software engin
 - Adding users
 - Removing a nomination or two -> adding user after
 - Url check when > 5 nominations are manually passed in 👀
-- Url check when adding multiple space/weird characters for names (like query stuff `?``=` `,` etc)
+- Url check when adding multiple space/weird characters for names (like query stuff `?`, `=`, `,` etc)
 - Test for text guide disappearing on 5 nominations
 - Test for blank state for listname & user name
 - toast sets stuff twice (fixed - don't put stuff in toast callback duh)
@@ -82,7 +82,7 @@ And why not save stuff upon closing tab or quitting browser?
 So what's up with URL stuff?
 - it's a hacky approach but it works ✨
 - I didn't think for the scope of this project, I would need to spin up a dedicated back-end express/next server w/ a db like postgres and didn't want to meddle with storing all that stuff. I knew i could just meddle with browser functions and mess with window.history and window.location stuff (not DOM manipulations because... React, and also my soul will cry). Wanted to spend more time learning client side stuff since I can usually spin up backends and APIs just fine but always had barebones front-end to go with it 😅
-- plus shopify does have a split for a separate back-end challenge... if they wanted backend here i feel they wouldn't ask for it separately but i may be wrong ¯\_(ツ)_/¯
+- plus shopify does have a split for a separate back-end challenge... if they wanted backend here i feel they wouldn't ask for it separately but i may be wrong ¯\\_(ツ)_/¯
 
 ### Commands
 
